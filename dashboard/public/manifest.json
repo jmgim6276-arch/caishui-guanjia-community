@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "财税管家",
+  "short_name": "财税管家",
+  "description": "财税管家社区版",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1117",
+  "theme_color": "#ffffff",
+  "prefer_related_applications": false,
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/branding/app-icon.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["productivity", "utilities"]
+}

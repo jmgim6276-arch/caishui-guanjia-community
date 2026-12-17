@@ -1,0 +1,16 @@
+{
+  "fixed": {
+    "file_version": "1.0.5"
+  },
+  "info": {
+    "0000": {
+      "ProductVersion": "1.0.5",
+      "FileVersion": "1.0.5",
+      "CompanyName": "社区版",
+      "FileDescription": "财税管家社区版",
+      "LegalCopyright": "Copyright © 2026",
+      "ProductName": "财税管家",
+      "Comments": "财税管家社区版桌面客户端"
+    }
+  }
+}
